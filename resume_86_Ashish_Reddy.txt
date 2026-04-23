@@ -1,0 +1,40 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Ashish Reddy
+EMAIL           : ashish.reddy86@hotmail.com
+PHONE           : +91-9367746365
+LOCATION        : Ludhiana
+EXPERIENCE      : 3 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Android Developer with 3 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Jetpack Compose, Dagger, and Java.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Jetpack Compose
+  • Dagger
+  • Java
+  • REST APIs
+  • Gradle
+  • Room DB
+  • Kotlin
+  • Coroutines
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Android Developer | HCL Technologies
+2021 - Present
+Worked on enterprise-level projects using Jetpack Compose and Dagger. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+M.Tech in Software Engineering, IIIT Hyderabad (2020)
+
+======================================================

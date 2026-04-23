@@ -1,0 +1,45 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Shweta Verma
+EMAIL           : shweta.verma49@outlook.com
+PHONE           : +91-9843990922
+LOCATION        : Ludhiana
+EXPERIENCE      : 5 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced DevOps Engineer with 5 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Docker, CI/CD, and Python.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Docker
+  • CI/CD
+  • Python
+  • Git
+  • Azure
+  • Terraform
+  • Grafana
+  • Bash Scripting
+  • Kubernetes
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+DevOps Engineer | Infosys
+2019 - 2021
+Worked on enterprise-level projects using Docker and CI/CD. Led a team of 8 engineers to deliver features on time.
+
+DevOps Engineer | Cognizant
+2020 - Present
+Worked on enterprise-level projects using Docker and CI/CD. Led a team of 5 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Sc. Computer Science, Delhi University (2018)
+
+======================================================

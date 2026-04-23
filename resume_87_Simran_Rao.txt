@@ -1,0 +1,39 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Simran Rao
+EMAIL           : simran.rao87@gmail.com
+PHONE           : +91-8768388404
+LOCATION        : Delhi
+EXPERIENCE      : 1 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Python Developer with 1 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Flask, Pandas, and Python.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Flask
+  • Pandas
+  • Python
+  • Redis
+  • AWS
+  • SQLAlchemy
+  • Celery
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Python Developer | Hexaware
+2023 - Present
+Worked on enterprise-level projects using Flask and Pandas. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Sc. Computer Science, Delhi University (2018)
+
+======================================================

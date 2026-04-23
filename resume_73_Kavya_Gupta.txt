@@ -1,0 +1,46 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Kavya Gupta
+EMAIL           : kavya.gupta73@outlook.com
+PHONE           : +91-9459399858
+LOCATION        : Chennai
+EXPERIENCE      : 5 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Java Developer with 5 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Hibernate, MySQL, and Java.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Hibernate
+  • MySQL
+  • Java
+  • Kafka
+  • Spring Boot
+  • REST APIs
+  • Git
+  • Angular
+  • Redis
+  • Docker
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Java Developer | Tech Mahindra
+2019 - 2022
+Worked on enterprise-level projects using Hibernate and MySQL. Led a team of 8 engineers to deliver features on time.
+
+Java Developer | Zensar
+2021 - Present
+Worked on enterprise-level projects using Hibernate and MySQL. Led a team of 5 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in CSE, Amity University (2019)
+
+======================================================

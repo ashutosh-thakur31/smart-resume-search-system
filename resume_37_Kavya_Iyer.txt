@@ -1,0 +1,50 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Kavya Iyer
+EMAIL           : kavya.iyer37@outlook.com
+PHONE           : +91-9836286454
+LOCATION        : Jaipur
+EXPERIENCE      : 5 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced DevOps Engineer with 5 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Docker, Git, and Python.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Docker
+  • Git
+  • Python
+  • Grafana
+  • Ansible
+  • Linux
+  • Azure
+  • Prometheus
+  • Jenkins
+  • Terraform
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+DevOps Engineer | Capgemini
+2019 - 2021
+Worked on enterprise-level projects using Docker and Git. Led a team of 8 engineers to deliver features on time.
+
+DevOps Engineer | Mindtree
+2022 - 2025
+Worked on enterprise-level projects using Docker and Git. Led a team of 9 engineers to deliver features on time.
+
+DevOps Engineer | IBM India
+2023 - Present
+Worked on enterprise-level projects using Docker and Git. Led a team of 2 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Sc. Computer Science, Delhi University (2018)
+
+======================================================

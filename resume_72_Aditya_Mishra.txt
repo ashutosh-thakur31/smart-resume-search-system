@@ -1,0 +1,42 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Aditya Mishra
+EMAIL           : aditya.mishra72@yahoo.com
+PHONE           : +91-9558757819
+LOCATION        : Ahmedabad
+EXPERIENCE      : 7 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Full Stack Python Developer with 7 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Django, JavaScript, and Docker.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Django
+  • JavaScript
+  • Docker
+  • Python
+  • Bootstrap
+  • PostgreSQL
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Full Stack Python Developer | KPIT
+2017 - 2020
+Worked on enterprise-level projects using Django and JavaScript. Led a team of 8 engineers to deliver features on time.
+
+Full Stack Python Developer | TCS
+2018 - Present
+Worked on enterprise-level projects using Django and JavaScript. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+M.Tech in Software Engineering, IIIT Hyderabad (2020)
+
+======================================================

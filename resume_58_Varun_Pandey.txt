@@ -1,0 +1,38 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Varun Pandey
+EMAIL           : varun.pandey58@hotmail.com
+PHONE           : +91-9549769273
+LOCATION        : Noida
+EXPERIENCE      : 9 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Android Developer with 9 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Java, Gradle, and Dagger.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Java
+  • Gradle
+  • Dagger
+  • Coroutines
+  • SQLite
+  • MVVM
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Android Developer | Mindtree
+2015 - Present
+Worked on enterprise-level projects using Java and Gradle. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+BCA + MCA, Symbiosis Institute (2018)
+
+======================================================

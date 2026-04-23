@@ -1,0 +1,48 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Isha Verma
+EMAIL           : isha.verma31@gmail.com
+PHONE           : +91-8532434220
+LOCATION        : Gurgaon
+EXPERIENCE      : 6 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Python Developer with 6 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Python, FastAPI, and Redis.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Python
+  • FastAPI
+  • Redis
+  • NumPy
+  • Pandas
+  • Celery
+  • Flask
+  • Linux
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Python Developer | IBM India
+2018 - 2020
+Worked on enterprise-level projects using Python and FastAPI. Led a team of 8 engineers to deliver features on time.
+
+Python Developer | Mastech Digital
+2021 - 2024
+Worked on enterprise-level projects using Python and FastAPI. Led a team of 3 engineers to deliver features on time.
+
+Python Developer | L&T Infotech
+2022 - Present
+Worked on enterprise-level projects using Python and FastAPI. Led a team of 6 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in IT, SRM University (2017)
+
+======================================================

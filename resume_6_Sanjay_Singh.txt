@@ -1,0 +1,46 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Sanjay Singh
+EMAIL           : sanjay.singh6@hotmail.com
+PHONE           : +91-9316383245
+LOCATION        : Kolkata
+EXPERIENCE      : 8 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Cloud Architect with 8 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Azure, Terraform, and Kubernetes.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Azure
+  • Terraform
+  • Kubernetes
+  • IAM
+  • AWS
+  • Networking
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Cloud Architect | Zensar
+2016 - 2017
+Worked on enterprise-level projects using Azure and Terraform. Led a team of 8 engineers to deliver features on time.
+
+Cloud Architect | KPIT
+2017 - 2018
+Worked on enterprise-level projects using Azure and Terraform. Led a team of 6 engineers to deliver features on time.
+
+Cloud Architect | Cognizant
+2018 - Present
+Worked on enterprise-level projects using Azure and Terraform. Led a team of 4 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+M.Sc. Data Science, IISc Bangalore (2021)
+
+======================================================

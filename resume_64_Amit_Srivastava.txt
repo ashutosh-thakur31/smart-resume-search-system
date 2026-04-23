@@ -1,0 +1,48 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Amit Srivastava
+EMAIL           : amit.srivastava64@yahoo.com
+PHONE           : +91-9553621507
+LOCATION        : Ahmedabad
+EXPERIENCE      : 1 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced ML Engineer with 1 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in TensorFlow, PyTorch, and Spark.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • TensorFlow
+  • PyTorch
+  • Spark
+  • Scikit-learn
+  • FastAPI
+  • Python
+  • MLflow
+  • Docker
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+ML Engineer | NIIT Technologies
+2023 - 2026
+Worked on enterprise-level projects using TensorFlow and PyTorch. Led a team of 8 engineers to deliver features on time.
+
+ML Engineer | NIIT Technologies
+2025 - 2027
+Worked on enterprise-level projects using TensorFlow and PyTorch. Led a team of 8 engineers to deliver features on time.
+
+ML Engineer | TCS
+2025 - Present
+Worked on enterprise-level projects using TensorFlow and PyTorch. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in ECE, VIT Vellore (2016)
+
+======================================================

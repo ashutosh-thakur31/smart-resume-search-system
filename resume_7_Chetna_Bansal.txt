@@ -1,0 +1,50 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Chetna Bansal
+EMAIL           : chetna.bansal7@gmail.com
+PHONE           : +91-9417025284
+LOCATION        : Hyderabad
+EXPERIENCE      : 6 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Data Scientist with 6 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Python, NLP, and Statistics.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Python
+  • NLP
+  • Statistics
+  • SQL
+  • Pandas
+  • Matplotlib
+  • Scikit-learn
+  • Tableau
+  • R
+  • NumPy
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Data Scientist | Wipro
+2018 - 2019
+Worked on enterprise-level projects using Python and NLP. Led a team of 8 engineers to deliver features on time.
+
+Data Scientist | Mindtree
+2020 - 2022
+Worked on enterprise-level projects using Python and NLP. Led a team of 3 engineers to deliver features on time.
+
+Data Scientist | Capgemini
+2024 - Present
+Worked on enterprise-level projects using Python and NLP. Led a team of 6 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in IT, SRM University (2017)
+
+======================================================

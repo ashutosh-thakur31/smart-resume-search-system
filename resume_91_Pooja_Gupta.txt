@@ -1,0 +1,38 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Pooja Gupta
+EMAIL           : pooja.gupta91@gmail.com
+PHONE           : +91-8770956560
+LOCATION        : Surat
+EXPERIENCE      : 4 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Data Engineer with 4 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in AWS, Hadoop, and Linux.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • AWS
+  • Hadoop
+  • Linux
+  • Databricks
+  • Python
+  • Redshift
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Data Engineer | Birlasoft
+2020 - Present
+Worked on enterprise-level projects using AWS and Hadoop. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in Computer Science, IIT Delhi (2018)
+
+======================================================

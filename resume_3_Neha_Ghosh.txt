@@ -1,0 +1,46 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Neha Ghosh
+EMAIL           : neha.ghosh3@gmail.com
+PHONE           : +91-9414457128
+LOCATION        : Ahmedabad
+EXPERIENCE      : 3 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Data Scientist with 3 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in TensorFlow, R, and Python.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • TensorFlow
+  • R
+  • Python
+  • Matplotlib
+  • Tableau
+  • Keras
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Data Scientist | Persistent Systems
+2021 - 2022
+Worked on enterprise-level projects using TensorFlow and R. Led a team of 8 engineers to deliver features on time.
+
+Data Scientist | Zensar
+2022 - 2023
+Worked on enterprise-level projects using TensorFlow and R. Led a team of 7 engineers to deliver features on time.
+
+Data Scientist | Cyient
+2023 - Present
+Worked on enterprise-level projects using TensorFlow and R. Led a team of 6 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+MCA, NIT Trichy (2019)
+
+======================================================

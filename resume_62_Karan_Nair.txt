@@ -1,0 +1,50 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Karan Nair
+EMAIL           : karan.nair62@hotmail.com
+PHONE           : +91-9552337429
+LOCATION        : Pune
+EXPERIENCE      : 3 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Android Developer with 3 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in SQLite, REST APIs, and MVVM.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • SQLite
+  • REST APIs
+  • MVVM
+  • Firebase
+  • Android SDK
+  • Room DB
+  • Java
+  • Coroutines
+  • XML
+  • Kotlin
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Android Developer | Mastech Digital
+2021 - 2024
+Worked on enterprise-level projects using SQLite and REST APIs. Led a team of 8 engineers to deliver features on time.
+
+Android Developer | Accenture
+2024 - 2027
+Worked on enterprise-level projects using SQLite and REST APIs. Led a team of 6 engineers to deliver features on time.
+
+Android Developer | Mastech Digital
+2027 - Present
+Worked on enterprise-level projects using SQLite and REST APIs. Led a team of 4 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in ECE, VIT Vellore (2016)
+
+======================================================

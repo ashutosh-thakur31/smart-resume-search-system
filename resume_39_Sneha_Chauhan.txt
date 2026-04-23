@@ -1,0 +1,46 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Sneha Chauhan
+EMAIL           : sneha.chauhan39@gmail.com
+PHONE           : +91-9837570532
+LOCATION        : Gurgaon
+EXPERIENCE      : 3 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Python Developer with 3 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Python, Flask, and Redis.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Python
+  • Flask
+  • Redis
+  • AWS
+  • SQLAlchemy
+  • Docker
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Python Developer | Wipro
+2021 - 2023
+Worked on enterprise-level projects using Python and Flask. Led a team of 8 engineers to deliver features on time.
+
+Python Developer | Mastech Digital
+2024 - 2027
+Worked on enterprise-level projects using Python and Flask. Led a team of 3 engineers to deliver features on time.
+
+Python Developer | Cyient
+2027 - Present
+Worked on enterprise-level projects using Python and Flask. Led a team of 6 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+MCA, NIT Trichy (2019)
+
+======================================================

@@ -1,0 +1,47 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Diya Sharma
+EMAIL           : 25mcd10021@outlook.com
+PHONE           : +91-9413173050
+LOCATION        : Pune
+EXPERIENCE      : 7 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced in chandigarh university as a CR and tpp CR also she want to become a artist
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • AWS
+  • Python
+  • Azure
+  • Docker
+  • Bash Scripting
+  • Helm
+  • Ansible
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+DevOps Engineer | Infosys
+2017 - 2018
+Worked on enterprise-level projects using AWS and Python. Led a team of 8 engineers to deliver features on time.
+
+DevOps Engineer | Cognizant
+2019 - 2021
+Worked on enterprise-level projects using AWS and Python. Led a team of 5 engineers to deliver features on time.
+
+DevOps Engineer | Persistent Systems
+2023 - Present
+Worked on enterprise-level projects using AWS and Python. Led a team of 2 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Sc. Computer Science, Delhi University (2018)
+
+======================================================

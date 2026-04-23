@@ -1,0 +1,38 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Rohit Das
+EMAIL           : rohit.das28@yahoo.com
+PHONE           : +91-8630508103
+LOCATION        : Chandigarh
+EXPERIENCE      : 1 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced ML Engineer with 1 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in FastAPI, NumPy, and Linux.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • FastAPI
+  • NumPy
+  • Linux
+  • Kubernetes
+  • Airflow
+  • Scikit-learn
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+ML Engineer | KPIT
+2023 - Present
+Worked on enterprise-level projects using FastAPI and NumPy. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.E. in Information Technology, BITS Pilani (2017)
+
+======================================================

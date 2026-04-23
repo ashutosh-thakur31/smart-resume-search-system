@@ -1,0 +1,46 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Tushar Mishra
+EMAIL           : tushar.mishra36@yahoo.com
+PHONE           : +91-8435644415
+LOCATION        : Chandigarh
+EXPERIENCE      : 7 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced ML Engineer with 7 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in PyTorch, MLflow, and Pandas.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • PyTorch
+  • MLflow
+  • Pandas
+  • Kubernetes
+  • NumPy
+  • Airflow
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+ML Engineer | TCS
+2017 - 2019
+Worked on enterprise-level projects using PyTorch and MLflow. Led a team of 8 engineers to deliver features on time.
+
+ML Engineer | KPIT
+2019 - 2021
+Worked on enterprise-level projects using PyTorch and MLflow. Led a team of 4 engineers to deliver features on time.
+
+ML Engineer | Accenture
+2023 - Present
+Worked on enterprise-level projects using PyTorch and MLflow. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+M.Tech in Software Engineering, IIIT Hyderabad (2020)
+
+======================================================

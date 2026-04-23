@@ -1,0 +1,40 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Tanya Bose
+EMAIL           : tanya.bose53@outlook.com
+PHONE           : +91-9646559078
+LOCATION        : Jaipur
+EXPERIENCE      : 8 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Java Developer with 8 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Java, Hibernate, and Git.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Java
+  • Hibernate
+  • Git
+  • Docker
+  • MySQL
+  • Kafka
+  • Microservices
+  • Redis
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Java Developer | Capgemini
+2016 - Present
+Worked on enterprise-level projects using Java and Hibernate. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+MCA, NIT Trichy (2019)
+
+======================================================

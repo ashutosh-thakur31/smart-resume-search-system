@@ -1,0 +1,49 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Ananya Pillai
+EMAIL           : ananya.pillai5@outlook.com
+PHONE           : +91-9415741206
+LOCATION        : Mumbai
+EXPERIENCE      : 1 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced DevOps Engineer with 1 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Helm, AWS, and Jenkins.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Helm
+  • AWS
+  • Jenkins
+  • Azure
+  • Grafana
+  • Git
+  • Kubernetes
+  • CI/CD
+  • Python
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+DevOps Engineer | Capgemini
+2023 - 2024
+Worked on enterprise-level projects using Helm and AWS. Led a team of 8 engineers to deliver features on time.
+
+DevOps Engineer | HCL Technologies
+2026 - 2029
+Worked on enterprise-level projects using Helm and AWS. Led a team of 9 engineers to deliver features on time.
+
+DevOps Engineer | IBM India
+2027 - Present
+Worked on enterprise-level projects using Helm and AWS. Led a team of 2 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in Computer Science, IIT Delhi (2018)
+
+======================================================

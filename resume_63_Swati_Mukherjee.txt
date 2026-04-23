@@ -1,0 +1,49 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Swati Mukherjee
+EMAIL           : swati.mukherjee63@gmail.com
+PHONE           : +91-9652979468
+LOCATION        : Delhi
+EXPERIENCE      : 1 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Python Developer with 1 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Python, SQLAlchemy, and Redis.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Python
+  • SQLAlchemy
+  • Redis
+  • AWS
+  • Docker
+  • NumPy
+  • Flask
+  • Pandas
+  • REST APIs
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Python Developer | IBM India
+2023 - 2026
+Worked on enterprise-level projects using Python and SQLAlchemy. Led a team of 8 engineers to deliver features on time.
+
+Python Developer | Mastech Digital
+2024 - 2025
+Worked on enterprise-level projects using Python and SQLAlchemy. Led a team of 3 engineers to deliver features on time.
+
+Python Developer | Infosys
+2027 - Present
+Worked on enterprise-level projects using Python and SQLAlchemy. Led a team of 6 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Sc. Computer Science, Delhi University (2018)
+
+======================================================

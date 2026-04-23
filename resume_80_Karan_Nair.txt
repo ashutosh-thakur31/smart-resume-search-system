@@ -1,0 +1,42 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Karan Nair
+EMAIL           : karan.nair80@yahoo.com
+PHONE           : +91-9363894131
+LOCATION        : Kochi
+EXPERIENCE      : 2 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Full Stack Python Developer with 2 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in CSS, Nginx, and Docker.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • CSS
+  • Nginx
+  • Docker
+  • Python
+  • REST APIs
+  • React
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Full Stack Python Developer | NIIT Technologies
+2022 - 2023
+Worked on enterprise-level projects using CSS and Nginx. Led a team of 8 engineers to deliver features on time.
+
+Full Stack Python Developer | TCS
+2023 - Present
+Worked on enterprise-level projects using CSS and Nginx. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+M.Sc. Data Science, IISc Bangalore (2021)
+
+======================================================

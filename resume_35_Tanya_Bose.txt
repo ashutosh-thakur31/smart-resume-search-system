@@ -1,0 +1,47 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Tanya Bose
+EMAIL           : tanya.bose35@gmail.com
+PHONE           : +91-8535002376
+LOCATION        : Kochi
+EXPERIENCE      : 9 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Python Developer with 9 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Celery, Pandas, and REST APIs.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Celery
+  • Pandas
+  • REST APIs
+  • Django
+  • Git
+  • FastAPI
+  • Redis
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Python Developer | Persistent Systems
+2015 - 2017
+Worked on enterprise-level projects using Celery and Pandas. Led a team of 8 engineers to deliver features on time.
+
+Python Developer | Zensar
+2016 - 2017
+Worked on enterprise-level projects using Celery and Pandas. Led a team of 7 engineers to deliver features on time.
+
+Python Developer | Tech Mahindra
+2017 - Present
+Worked on enterprise-level projects using Celery and Pandas. Led a team of 6 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in CSE, Amity University (2019)
+
+======================================================

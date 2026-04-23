@@ -1,0 +1,44 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Vikram Reddy
+EMAIL           : vikram.reddy12@yahoo.com
+PHONE           : +91-9320235479
+LOCATION        : Chennai
+EXPERIENCE      : 7 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced ML Engineer with 7 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Kubernetes, PyTorch, and MLflow.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Kubernetes
+  • PyTorch
+  • MLflow
+  • Scikit-learn
+  • Airflow
+  • Docker
+  • Git
+  • Python
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+ML Engineer | KPIT
+2017 - 2018
+Worked on enterprise-level projects using Kubernetes and PyTorch. Led a team of 8 engineers to deliver features on time.
+
+ML Engineer | Mphasis
+2018 - Present
+Worked on enterprise-level projects using Kubernetes and PyTorch. Led a team of 4 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+M.Tech in Software Engineering, IIIT Hyderabad (2020)
+
+======================================================

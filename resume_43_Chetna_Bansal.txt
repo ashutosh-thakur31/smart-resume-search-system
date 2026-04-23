@@ -1,0 +1,43 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Chetna Bansal
+EMAIL           : chetna.bansal43@gmail.com
+PHONE           : +91-9840138688
+LOCATION        : Kolkata
+EXPERIENCE      : 6 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Python Developer with 6 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Python, Git, and Pandas.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Python
+  • Git
+  • Pandas
+  • Celery
+  • Flask
+  • FastAPI
+  • Docker
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Python Developer | Birlasoft
+2018 - 2020
+Worked on enterprise-level projects using Python and Git. Led a team of 8 engineers to deliver features on time.
+
+Python Developer | HCL Technologies
+2019 - Present
+Worked on enterprise-level projects using Python and Git. Led a team of 7 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in Computer Science, IIT Delhi (2018)
+
+======================================================

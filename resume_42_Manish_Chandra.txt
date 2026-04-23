@@ -1,0 +1,44 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Manish Chandra
+EMAIL           : manish.chandra42@hotmail.com
+PHONE           : +91-8439496649
+LOCATION        : Noida
+EXPERIENCE      : 6 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Android Developer with 6 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Git, Jetpack Compose, and Java.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Git
+  • Jetpack Compose
+  • Java
+  • MVVM
+  • Gradle
+  • Coroutines
+  • Room DB
+  • Android SDK
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Android Developer | HCL Technologies
+2018 - 2020
+Worked on enterprise-level projects using Git and Jetpack Compose. Led a team of 8 engineers to deliver features on time.
+
+Android Developer | TCS
+2021 - Present
+Worked on enterprise-level projects using Git and Jetpack Compose. Led a team of 2 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.E. in Information Technology, BITS Pilani (2017)
+
+======================================================

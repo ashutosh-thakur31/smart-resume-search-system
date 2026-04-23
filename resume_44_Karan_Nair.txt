@@ -1,0 +1,42 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Karan Nair
+EMAIL           : karan.nair44@yahoo.com
+PHONE           : +91-9740780727
+LOCATION        : Chandigarh
+EXPERIENCE      : 4 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced ML Engineer with 4 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in TensorFlow, NumPy, and FastAPI.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • TensorFlow
+  • NumPy
+  • FastAPI
+  • Git
+  • MLflow
+  • PyTorch
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+ML Engineer | Accenture
+2020 - 2022
+Worked on enterprise-level projects using TensorFlow and NumPy. Led a team of 8 engineers to deliver features on time.
+
+ML Engineer | KPIT
+2022 - Present
+Worked on enterprise-level projects using TensorFlow and NumPy. Led a team of 4 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+M.Sc. Data Science, IISc Bangalore (2021)
+
+======================================================

@@ -1,0 +1,48 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Monika Pillai
+EMAIL           : monika.pillai97@outlook.com
+PHONE           : +91-8574808794
+LOCATION        : Chandigarh
+EXPERIENCE      : 3 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Java Developer with 3 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Java, Kafka, and Spring Boot.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Java
+  • Kafka
+  • Spring Boot
+  • REST APIs
+  • MySQL
+  • Git
+  • Redis
+  • Docker
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Java Developer | Infosys
+2021 - 2022
+Worked on enterprise-level projects using Java and Kafka. Led a team of 8 engineers to deliver features on time.
+
+Java Developer | Zensar
+2022 - 2023
+Worked on enterprise-level projects using Java and Kafka. Led a team of 5 engineers to deliver features on time.
+
+Java Developer | Hexaware
+2027 - Present
+Worked on enterprise-level projects using Java and Kafka. Led a team of 2 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in CSE, Amity University (2019)
+
+======================================================

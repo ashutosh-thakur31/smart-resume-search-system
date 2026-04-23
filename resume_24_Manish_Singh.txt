@@ -1,0 +1,39 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Manish Singh
+EMAIL           : manish.singh24@yahoo.com
+PHONE           : +91-8627939947
+LOCATION        : Bangalore
+EXPERIENCE      : 7 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced ML Engineer with 7 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Kubernetes, MLflow, and TensorFlow.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Kubernetes
+  • MLflow
+  • TensorFlow
+  • FastAPI
+  • AWS SageMaker
+  • NumPy
+  • Spark
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+ML Engineer | Mphasis
+2017 - Present
+Worked on enterprise-level projects using Kubernetes and MLflow. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+M.Tech in Software Engineering, IIIT Hyderabad (2020)
+
+======================================================

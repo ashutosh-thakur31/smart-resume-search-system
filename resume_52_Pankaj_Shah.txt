@@ -1,0 +1,41 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Pankaj Shah
+EMAIL           : pankaj.shah52@yahoo.com
+PHONE           : +91-9745917039
+LOCATION        : Chandigarh
+EXPERIENCE      : 1 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced ML Engineer with 1 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in TensorFlow, Git, and MLflow.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • TensorFlow
+  • Git
+  • MLflow
+  • FastAPI
+  • AWS SageMaker
+  • PyTorch
+  • Scikit-learn
+  • Linux
+  • Airflow
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+ML Engineer | TCS
+2023 - Present
+Worked on enterprise-level projects using TensorFlow and Git. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in ECE, VIT Vellore (2016)
+
+======================================================

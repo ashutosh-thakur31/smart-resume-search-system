@@ -1,0 +1,49 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Sneha Chauhan
+EMAIL           : sneha.chauhan93@outlook.com
+PHONE           : +91-8772240638
+LOCATION        : Bangalore
+EXPERIENCE      : 2 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Java Developer with 2 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Hibernate, Git, and Java.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Hibernate
+  • Git
+  • Java
+  • MySQL
+  • AWS
+  • Microservices
+  • REST APIs
+  • Redis
+  • Angular
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Java Developer | L&T Infotech
+2022 - 2023
+Worked on enterprise-level projects using Hibernate and Git. Led a team of 8 engineers to deliver features on time.
+
+Java Developer | Mastech Digital
+2024 - 2026
+Worked on enterprise-level projects using Hibernate and Git. Led a team of 9 engineers to deliver features on time.
+
+Java Developer | Birlasoft
+2024 - Present
+Worked on enterprise-level projects using Hibernate and Git. Led a team of 2 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in IT, SRM University (2017)
+
+======================================================

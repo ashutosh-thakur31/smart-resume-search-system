@@ -1,0 +1,42 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Jyoti Patel
+EMAIL           : jyoti.patel77@outlook.com
+PHONE           : +91-9461968014
+LOCATION        : Bangalore
+EXPERIENCE      : 8 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Java Developer with 8 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Java, MySQL, and Spring Boot.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Java
+  • MySQL
+  • Spring Boot
+  • Microservices
+  • Hibernate
+  • Docker
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Java Developer | L&T Infotech
+2016 - 2019
+Worked on enterprise-level projects using Java and MySQL. Led a team of 8 engineers to deliver features on time.
+
+Java Developer | Mindtree
+2019 - Present
+Worked on enterprise-level projects using Java and MySQL. Led a team of 9 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+MCA, NIT Trichy (2019)
+
+======================================================

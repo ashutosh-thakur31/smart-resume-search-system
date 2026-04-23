@@ -1,0 +1,47 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Rohit Das
+EMAIL           : rohit.das10@hotmail.com
+PHONE           : +91-9318951401
+LOCATION        : Delhi
+EXPERIENCE      : 2 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Cloud Architect with 2 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Microservices, IAM, and Azure.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Microservices
+  • IAM
+  • Azure
+  • Jenkins
+  • CI/CD
+  • Python
+  • Ansible
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Cloud Architect | HCL Technologies
+2022 - 2023
+Worked on enterprise-level projects using Microservices and IAM. Led a team of 8 engineers to deliver features on time.
+
+Cloud Architect | TCS
+2024 - 2026
+Worked on enterprise-level projects using Microservices and IAM. Led a team of 2 engineers to deliver features on time.
+
+Cloud Architect | Mastech Digital
+2028 - Present
+Worked on enterprise-level projects using Microservices and IAM. Led a team of 4 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+M.Tech in Software Engineering, IIIT Hyderabad (2020)
+
+======================================================

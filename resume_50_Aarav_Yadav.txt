@@ -1,0 +1,42 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Aarav Yadav
+EMAIL           : aarav.yadav50@hotmail.com
+PHONE           : +91-9744632961
+LOCATION        : Noida
+EXPERIENCE      : 3 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Android Developer with 3 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Java, XML, and Dagger.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Java
+  • XML
+  • Dagger
+  • Firebase
+  • MVVM
+  • Kotlin
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Android Developer | Cognizant
+2021 - 2023
+Worked on enterprise-level projects using Java and XML. Led a team of 8 engineers to deliver features on time.
+
+Android Developer | Mphasis
+2023 - Present
+Worked on enterprise-level projects using Java and XML. Led a team of 2 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in ECE, VIT Vellore (2016)
+
+======================================================

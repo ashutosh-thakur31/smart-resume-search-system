@@ -1,0 +1,45 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Kavya Iyer
+EMAIL           : kavya.iyer19@gmail.com
+PHONE           : +91-8724729752
+LOCATION        : Kochi
+EXPERIENCE      : 6 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Python Developer with 6 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Python, Linux, and Pandas.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Python
+  • Linux
+  • Pandas
+  • NumPy
+  • REST APIs
+  • Django
+  • Git
+  • SQLAlchemy
+  • Redis
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Python Developer | Persistent Systems
+2018 - 2019
+Worked on enterprise-level projects using Python and Linux. Led a team of 8 engineers to deliver features on time.
+
+Python Developer | Zensar
+2020 - Present
+Worked on enterprise-level projects using Python and Linux. Led a team of 7 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in IT, SRM University (2017)
+
+======================================================

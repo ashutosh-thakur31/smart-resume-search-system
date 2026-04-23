@@ -1,0 +1,44 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Vikas Sharma
+EMAIL           : vikas.sharma20@yahoo.com
+PHONE           : +91-8625371791
+LOCATION        : Chandigarh
+EXPERIENCE      : 4 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced ML Engineer with 4 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in TensorFlow, NumPy, and Docker.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • TensorFlow
+  • NumPy
+  • Docker
+  • Kubernetes
+  • MLflow
+  • Airflow
+  • Linux
+  • Spark
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+ML Engineer | TCS
+2020 - 2021
+Worked on enterprise-level projects using TensorFlow and NumPy. Led a team of 8 engineers to deliver features on time.
+
+ML Engineer | Mphasis
+2021 - Present
+Worked on enterprise-level projects using TensorFlow and NumPy. Led a team of 4 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+BCA + MCA, Symbiosis Institute (2018)
+
+======================================================

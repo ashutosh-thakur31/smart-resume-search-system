@@ -1,0 +1,42 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Nikhil Nair
+EMAIL           : nikhil.nair26@hotmail.com
+PHONE           : +91-8629224025
+LOCATION        : Delhi
+EXPERIENCE      : 5 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Cloud Architect with 5 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Azure, Jenkins, and Microservices.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Azure
+  • Jenkins
+  • Microservices
+  • Python
+  • Kubernetes
+  • Docker
+  • Security
+  • Networking
+  • GCP
+  • IAM
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Cloud Architect | HCL Technologies
+2019 - Present
+Worked on enterprise-level projects using Azure and Jenkins. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in ECE, VIT Vellore (2016)
+
+======================================================

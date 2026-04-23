@@ -1,0 +1,48 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Pankaj Shah
+EMAIL           : pankaj.shah34@hotmail.com
+PHONE           : +91-8434360337
+LOCATION        : Noida
+EXPERIENCE      : 2 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Cloud Architect with 2 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Jenkins, IAM, and CI/CD.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Jenkins
+  • IAM
+  • CI/CD
+  • Python
+  • Azure
+  • Security
+  • Kubernetes
+  • GCP
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Cloud Architect | Cognizant
+2022 - 2024
+Worked on enterprise-level projects using Jenkins and IAM. Led a team of 8 engineers to deliver features on time.
+
+Cloud Architect | TCS
+2025 - 2028
+Worked on enterprise-level projects using Jenkins and IAM. Led a team of 2 engineers to deliver features on time.
+
+Cloud Architect | HCL Technologies
+2026 - Present
+Worked on enterprise-level projects using Jenkins and IAM. Led a team of 4 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+BCA + MCA, Symbiosis Institute (2018)
+
+======================================================

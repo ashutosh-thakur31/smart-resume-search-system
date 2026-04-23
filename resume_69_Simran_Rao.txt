@@ -1,0 +1,46 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Simran Rao
+EMAIL           : simran.rao69@outlook.com
+PHONE           : +91-9456831702
+LOCATION        : Bangalore
+EXPERIENCE      : 2 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Java Developer with 2 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in MySQL, Kafka, and Hibernate.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • MySQL
+  • Kafka
+  • Hibernate
+  • REST APIs
+  • Java
+  • Linux
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Java Developer | Capgemini
+2022 - 2025
+Worked on enterprise-level projects using MySQL and Kafka. Led a team of 8 engineers to deliver features on time.
+
+Java Developer | Mindtree
+2023 - 2024
+Worked on enterprise-level projects using MySQL and Kafka. Led a team of 9 engineers to deliver features on time.
+
+Java Developer | Persistent Systems
+2026 - Present
+Worked on enterprise-level projects using MySQL and Kafka. Led a team of 2 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in IT, SRM University (2017)
+
+======================================================

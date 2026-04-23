@@ -1,0 +1,38 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Monika Pillai
+EMAIL           : monika.pillai61@outlook.com
+PHONE           : +91-9651695390
+LOCATION        : Jaipur
+EXPERIENCE      : 5 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Java Developer with 5 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Git, Redis, and Microservices.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Git
+  • Redis
+  • Microservices
+  • Docker
+  • JUnit
+  • Angular
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Java Developer | L&T Infotech
+2019 - Present
+Worked on enterprise-level projects using Git and Redis. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Sc. Computer Science, Delhi University (2018)
+
+======================================================

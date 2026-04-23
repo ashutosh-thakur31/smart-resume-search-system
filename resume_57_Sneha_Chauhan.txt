@@ -1,0 +1,39 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Sneha Chauhan
+EMAIL           : sneha.chauhan57@outlook.com
+PHONE           : +91-9649127234
+LOCATION        : Chennai
+EXPERIENCE      : 2 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Java Developer with 2 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in MySQL, Kafka, and Hibernate.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • MySQL
+  • Kafka
+  • Hibernate
+  • Redis
+  • Git
+  • Microservices
+  • Maven
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Java Developer | Tech Mahindra
+2022 - Present
+Worked on enterprise-level projects using MySQL and Kafka. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in IT, SRM University (2017)
+
+======================================================

@@ -1,0 +1,42 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Tanya Bose
+EMAIL           : tanya.bose17@outlook.com
+PHONE           : +91-8723445674
+LOCATION        : Ludhiana
+EXPERIENCE      : 1 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced DevOps Engineer with 1 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Jenkins, Helm, and Docker.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Jenkins
+  • Helm
+  • Docker
+  • Bash Scripting
+  • Azure
+  • Python
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+DevOps Engineer | Infosys
+2023 - 2024
+Worked on enterprise-level projects using Jenkins and Helm. Led a team of 8 engineers to deliver features on time.
+
+DevOps Engineer | Cognizant
+2026 - Present
+Worked on enterprise-level projects using Jenkins and Helm. Led a team of 5 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in Computer Science, IIT Delhi (2018)
+
+======================================================

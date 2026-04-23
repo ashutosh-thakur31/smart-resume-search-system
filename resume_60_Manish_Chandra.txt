@@ -1,0 +1,41 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Manish Chandra
+EMAIL           : manish.chandra60@yahoo.com
+PHONE           : +91-9551053351
+LOCATION        : Hyderabad
+EXPERIENCE      : 7 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced ML Engineer with 7 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Airflow, MLflow, and Kubernetes.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Airflow
+  • MLflow
+  • Kubernetes
+  • Scikit-learn
+  • FastAPI
+  • Docker
+  • AWS SageMaker
+  • Linux
+  • TensorFlow
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+ML Engineer | Accenture
+2017 - Present
+Worked on enterprise-level projects using Airflow and MLflow. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+M.Tech in Software Engineering, IIIT Hyderabad (2020)
+
+======================================================

@@ -1,0 +1,40 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Meera Tiwari
+EMAIL           : meera.tiwari89@outlook.com
+PHONE           : +91-8769672482
+LOCATION        : Chandigarh
+EXPERIENCE      : 8 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Java Developer with 8 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Kafka, JUnit, and MySQL.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Kafka
+  • JUnit
+  • MySQL
+  • Redis
+  • Hibernate
+  • Git
+  • Linux
+  • Docker
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Java Developer | Tech Mahindra
+2016 - Present
+Worked on enterprise-level projects using Kafka and JUnit. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+MCA, NIT Trichy (2019)
+
+======================================================

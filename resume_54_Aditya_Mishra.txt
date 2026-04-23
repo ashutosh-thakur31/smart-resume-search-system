@@ -1,0 +1,39 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Aditya Mishra
+EMAIL           : aditya.mishra54@hotmail.com
+PHONE           : +91-9747201117
+LOCATION        : Pune
+EXPERIENCE      : 6 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Android Developer with 6 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Java, MVVM, and REST APIs.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Java
+  • MVVM
+  • REST APIs
+  • Coroutines
+  • XML
+  • SQLite
+  • Retrofit
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Android Developer | Zensar
+2018 - Present
+Worked on enterprise-level projects using Java and MVVM. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.E. in Information Technology, BITS Pilani (2017)
+
+======================================================

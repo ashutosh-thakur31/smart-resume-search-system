@@ -1,0 +1,38 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Kavya Iyer
+EMAIL           : kavya.iyer55@gmail.com
+PHONE           : +91-9647843156
+LOCATION        : Gurgaon
+EXPERIENCE      : 6 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Python Developer with 6 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Pandas, Linux, and Python.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Pandas
+  • Linux
+  • Python
+  • Redis
+  • Flask
+  • AWS
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Python Developer | Wipro
+2018 - Present
+Worked on enterprise-level projects using Pandas and Linux. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in Computer Science, IIT Delhi (2018)
+
+======================================================

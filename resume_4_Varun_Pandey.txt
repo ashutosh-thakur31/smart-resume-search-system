@@ -1,0 +1,50 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Varun Pandey
+EMAIL           : varun.pandey4@yahoo.com
+PHONE           : +91-9315099167
+LOCATION        : Chennai
+EXPERIENCE      : 1 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced ML Engineer with 1 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Kubernetes, MLflow, and Git.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Kubernetes
+  • MLflow
+  • Git
+  • Scikit-learn
+  • AWS SageMaker
+  • FastAPI
+  • Linux
+  • Airflow
+  • Spark
+  • Docker
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+ML Engineer | TCS
+2023 - 2024
+Worked on enterprise-level projects using Kubernetes and MLflow. Led a team of 8 engineers to deliver features on time.
+
+ML Engineer | Mphasis
+2025 - 2027
+Worked on enterprise-level projects using Kubernetes and MLflow. Led a team of 4 engineers to deliver features on time.
+
+ML Engineer | KPIT
+2029 - Present
+Worked on enterprise-level projects using Kubernetes and MLflow. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.E. in Information Technology, BITS Pilani (2017)
+
+======================================================

@@ -1,0 +1,48 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Swati Mehta
+EMAIL           : swati.mehta9@outlook.com
+PHONE           : +91-8718309362
+LOCATION        : Pune
+EXPERIENCE      : 4 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced DevOps Engineer with 4 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Jenkins, Kubernetes, and Docker.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Jenkins
+  • Kubernetes
+  • Docker
+  • Azure
+  • AWS
+  • Git
+  • Prometheus
+  • CI/CD
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+DevOps Engineer | Cyient
+2020 - 2021
+Worked on enterprise-level projects using Jenkins and Kubernetes. Led a team of 8 engineers to deliver features on time.
+
+DevOps Engineer | Cognizant
+2021 - 2022
+Worked on enterprise-level projects using Jenkins and Kubernetes. Led a team of 5 engineers to deliver features on time.
+
+DevOps Engineer | Hexaware
+2022 - Present
+Worked on enterprise-level projects using Jenkins and Kubernetes. Led a team of 2 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in CSE, Amity University (2019)
+
+======================================================

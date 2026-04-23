@@ -1,0 +1,49 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Nikhil Srivastava
+EMAIL           : nikhil.srivastava8@yahoo.com
+PHONE           : +91-9317667323
+LOCATION        : Bangalore
+EXPERIENCE      : 4 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced ML Engineer with 4 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in TensorFlow, MLflow, and Airflow.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • TensorFlow
+  • MLflow
+  • Airflow
+  • Pandas
+  • Kubernetes
+  • FastAPI
+  • Spark
+  • Docker
+  • Git
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+ML Engineer | Mphasis
+2020 - 2021
+Worked on enterprise-level projects using TensorFlow and MLflow. Led a team of 8 engineers to deliver features on time.
+
+ML Engineer | NIIT Technologies
+2023 - 2026
+Worked on enterprise-level projects using TensorFlow and MLflow. Led a team of 8 engineers to deliver features on time.
+
+ML Engineer | Mphasis
+2024 - Present
+Worked on enterprise-level projects using TensorFlow and MLflow. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+BCA + MCA, Symbiosis Institute (2018)
+
+======================================================

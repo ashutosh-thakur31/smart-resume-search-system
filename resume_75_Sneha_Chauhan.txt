@@ -1,0 +1,44 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Sneha Chauhan
+EMAIL           : sneha.chauhan75@gmail.com
+PHONE           : +91-9460683936
+LOCATION        : Kolkata
+EXPERIENCE      : 1 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Python Developer with 1 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Python, Pandas, and Flask.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Python
+  • Pandas
+  • Flask
+  • AWS
+  • REST APIs
+  • Linux
+  • Docker
+  • Git
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Python Developer | Birlasoft
+2023 - 2026
+Worked on enterprise-level projects using Python and Pandas. Led a team of 8 engineers to deliver features on time.
+
+Python Developer | HCL Technologies
+2024 - Present
+Worked on enterprise-level projects using Python and Pandas. Led a team of 7 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Sc. Computer Science, Delhi University (2018)
+
+======================================================

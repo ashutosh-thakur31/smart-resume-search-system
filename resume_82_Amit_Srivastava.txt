@@ -1,0 +1,41 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Amit Srivastava
+EMAIL           : amit.srivastava82@hotmail.com
+PHONE           : +91-9365178209
+LOCATION        : Mumbai
+EXPERIENCE      : 9 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Android Developer with 9 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in SQLite, Git, and Kotlin.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • SQLite
+  • Git
+  • Kotlin
+  • Retrofit
+  • REST APIs
+  • Room DB
+  • XML
+  • Dagger
+  • Java
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Android Developer | Cognizant
+2015 - Present
+Worked on enterprise-level projects using SQLite and Git. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+BCA + MCA, Symbiosis Institute (2018)
+
+======================================================

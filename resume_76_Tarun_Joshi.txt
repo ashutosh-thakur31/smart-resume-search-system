@@ -1,0 +1,43 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Tarun Joshi
+EMAIL           : tarun.joshi76@yahoo.com
+PHONE           : +91-9361325975
+LOCATION        : Hyderabad
+EXPERIENCE      : 8 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Full Stack Python Developer with 8 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Django, React, and Git.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Django
+  • React
+  • Git
+  • Nginx
+  • JavaScript
+  • Docker
+  • PostgreSQL
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Full Stack Python Developer | Accenture
+2016 - 2019
+Worked on enterprise-level projects using Django and React. Led a team of 8 engineers to deliver features on time.
+
+Full Stack Python Developer | KPIT
+2018 - Present
+Worked on enterprise-level projects using Django and React. Led a team of 4 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in ECE, VIT Vellore (2016)
+
+======================================================

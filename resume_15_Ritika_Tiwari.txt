@@ -1,0 +1,46 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Ritika Tiwari
+EMAIL           : ritika.tiwari15@gmail.com
+PHONE           : +91-8722161596
+LOCATION        : Hyderabad
+EXPERIENCE      : 3 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Data Scientist with 3 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Python, Statistics, and Matplotlib.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Python
+  • Statistics
+  • Matplotlib
+  • SQL
+  • NumPy
+  • Scikit-learn
+  • Pandas
+  • Jupyter
+  • TensorFlow
+  • Deep Learning
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Data Scientist | IBM India
+2021 - 2022
+Worked on enterprise-level projects using Python and Statistics. Led a team of 8 engineers to deliver features on time.
+
+Data Scientist | Mastech Digital
+2022 - Present
+Worked on enterprise-level projects using Python and Statistics. Led a team of 3 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+MCA, NIT Trichy (2019)
+
+======================================================

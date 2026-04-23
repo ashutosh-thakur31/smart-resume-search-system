@@ -1,0 +1,48 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Shweta Saxena
+EMAIL           : shweta.saxena67@gmail.com
+PHONE           : +91-9455547624
+LOCATION        : Kolkata
+EXPERIENCE      : 4 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Python Developer with 4 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Git, FastAPI, and Celery.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Git
+  • FastAPI
+  • Celery
+  • Docker
+  • Flask
+  • NumPy
+  • REST APIs
+  • Linux
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Python Developer | Persistent Systems
+2020 - 2023
+Worked on enterprise-level projects using Git and FastAPI. Led a team of 8 engineers to deliver features on time.
+
+Python Developer | HCL Technologies
+2022 - 2024
+Worked on enterprise-level projects using Git and FastAPI. Led a team of 7 engineers to deliver features on time.
+
+Python Developer | L&T Infotech
+2022 - Present
+Worked on enterprise-level projects using Git and FastAPI. Led a team of 6 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in Computer Science, IIT Delhi (2018)
+
+======================================================

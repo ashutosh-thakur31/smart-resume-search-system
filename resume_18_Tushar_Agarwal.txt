@@ -1,0 +1,46 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Tushar Agarwal
+EMAIL           : tushar.agarwal18@hotmail.com
+PHONE           : +91-8624087713
+LOCATION        : Delhi
+EXPERIENCE      : 8 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Cloud Architect with 8 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Terraform, Ansible, and IAM.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Terraform
+  • Ansible
+  • IAM
+  • Python
+  • AWS
+  • Jenkins
+  • Networking
+  • Microservices
+  • Kubernetes
+  • GCP
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Cloud Architect | Cognizant
+2016 - 2017
+Worked on enterprise-level projects using Terraform and Ansible. Led a team of 8 engineers to deliver features on time.
+
+Cloud Architect | TCS
+2017 - Present
+Worked on enterprise-level projects using Terraform and Ansible. Led a team of 2 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+M.Sc. Data Science, IISc Bangalore (2021)
+
+======================================================

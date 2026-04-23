@@ -1,0 +1,42 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Rahul Kumar
+EMAIL           : rahul.kumar84@yahoo.com
+PHONE           : +91-9366462287
+LOCATION        : Hyderabad
+EXPERIENCE      : 5 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Full Stack Python Developer with 5 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Django, Git, and REST APIs.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Django
+  • Git
+  • REST APIs
+  • PostgreSQL
+  • TypeScript
+  • Docker
+  • CSS
+  • Python
+  • JavaScript
+  • Bootstrap
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Full Stack Python Developer | TCS
+2019 - Present
+Worked on enterprise-level projects using Django and Git. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+BCA + MCA, Symbiosis Institute (2018)
+
+======================================================

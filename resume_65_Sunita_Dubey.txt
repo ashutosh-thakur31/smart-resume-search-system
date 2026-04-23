@@ -1,0 +1,47 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Sunita Dubey
+EMAIL           : sunita.dubey65@outlook.com
+PHONE           : +91-9454263546
+LOCATION        : Chennai
+EXPERIENCE      : 8 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Java Developer with 8 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Java, Git, and Spring Boot.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Java
+  • Git
+  • Spring Boot
+  • Kafka
+  • Linux
+  • Angular
+  • Hibernate
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Java Developer | Infosys
+2016 - 2019
+Worked on enterprise-level projects using Java and Git. Led a team of 8 engineers to deliver features on time.
+
+Java Developer | Zensar
+2019 - 2022
+Worked on enterprise-level projects using Java and Git. Led a team of 5 engineers to deliver features on time.
+
+Java Developer | Wipro
+2022 - Present
+Worked on enterprise-level projects using Java and Git. Led a team of 2 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+MCA, NIT Trichy (2019)
+
+======================================================

@@ -1,0 +1,41 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Swati Mehta
+EMAIL           : swati.mehta27@gmail.com
+PHONE           : +91-8529866064
+LOCATION        : Kochi
+EXPERIENCE      : 3 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Python Developer with 3 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Redis, Flask, and REST APIs.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Redis
+  • Flask
+  • REST APIs
+  • SQLAlchemy
+  • Docker
+  • Git
+  • Python
+  • PostgreSQL
+  • Celery
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Python Developer | Hexaware
+2021 - Present
+Worked on enterprise-level projects using Redis and Flask. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+MCA, NIT Trichy (2019)
+
+======================================================

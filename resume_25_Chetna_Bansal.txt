@@ -1,0 +1,38 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Chetna Bansal
+EMAIL           : chetna.bansal25@outlook.com
+PHONE           : +91-8528581986
+LOCATION        : Ludhiana
+EXPERIENCE      : 5 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced DevOps Engineer with 5 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Docker, Python, and Grafana.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Docker
+  • Python
+  • Grafana
+  • AWS
+  • Prometheus
+  • CI/CD
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+DevOps Engineer | Cyient
+2019 - Present
+Worked on enterprise-level projects using Docker and Python. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Sc. Computer Science, Delhi University (2018)
+
+======================================================

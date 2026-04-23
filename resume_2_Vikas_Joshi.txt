@@ -1,0 +1,47 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Vikas Joshi
+EMAIL           : vikas.joshi2@hotmail.com
+PHONE           : +91-9313815089
+LOCATION        : Delhi
+EXPERIENCE      : 5 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Cloud Architect with 5 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Azure, CI/CD, and Terraform.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Azure
+  • CI/CD
+  • Terraform
+  • Kubernetes
+  • Security
+  • Python
+  • Microservices
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Cloud Architect | Cognizant
+2019 - 2020
+Worked on enterprise-level projects using Azure and CI/CD. Led a team of 8 engineers to deliver features on time.
+
+Cloud Architect | TCS
+2022 - 2025
+Worked on enterprise-level projects using Azure and CI/CD. Led a team of 2 engineers to deliver features on time.
+
+Cloud Architect | Zensar
+2023 - Present
+Worked on enterprise-level projects using Azure and CI/CD. Led a team of 4 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in ECE, VIT Vellore (2016)
+
+======================================================

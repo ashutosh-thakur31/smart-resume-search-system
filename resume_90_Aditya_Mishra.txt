@@ -1,0 +1,39 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Aditya Mishra
+EMAIL           : aditya.mishra90@hotmail.com
+PHONE           : +91-8670314521
+LOCATION        : Mumbai
+EXPERIENCE      : 6 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Android Developer with 6 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Firebase, XML, and REST APIs.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Firebase
+  • XML
+  • REST APIs
+  • Git
+  • Dagger
+  • SQLite
+  • Room DB
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Android Developer | Mindtree
+2018 - Present
+Worked on enterprise-level projects using Firebase and XML. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.E. in Information Technology, BITS Pilani (2017)
+
+======================================================

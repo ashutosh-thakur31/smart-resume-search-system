@@ -1,0 +1,42 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Komal Dubey
+EMAIL           : komal.dubey11@gmail.com
+PHONE           : +91-8719593440
+LOCATION        : Kochi
+EXPERIENCE      : 9 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Data Scientist with 9 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Matplotlib, Deep Learning, and Tableau.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Matplotlib
+  • Deep Learning
+  • Tableau
+  • SQL
+  • TensorFlow
+  • Machine Learning
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Data Scientist | Hexaware
+2015 - 2016
+Worked on enterprise-level projects using Matplotlib and Deep Learning. Led a team of 8 engineers to deliver features on time.
+
+Data Scientist | Zensar
+2018 - Present
+Worked on enterprise-level projects using Matplotlib and Deep Learning. Led a team of 7 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in CSE, Amity University (2019)
+
+======================================================

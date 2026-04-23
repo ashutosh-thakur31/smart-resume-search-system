@@ -1,0 +1,44 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Manish Chandra
+EMAIL           : manish.chandra78@hotmail.com
+PHONE           : +91-9362610053
+LOCATION        : Pune
+EXPERIENCE      : 6 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Android Developer with 6 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Firebase, REST APIs, and Dagger.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Firebase
+  • REST APIs
+  • Dagger
+  • Retrofit
+  • Java
+  • Kotlin
+  • MVVM
+  • Room DB
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Android Developer | Mastech Digital
+2018 - 2019
+Worked on enterprise-level projects using Firebase and REST APIs. Led a team of 8 engineers to deliver features on time.
+
+Android Developer | Accenture
+2020 - Present
+Worked on enterprise-level projects using Firebase and REST APIs. Led a team of 6 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.E. in Information Technology, BITS Pilani (2017)
+
+======================================================

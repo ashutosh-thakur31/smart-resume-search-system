@@ -1,0 +1,49 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Vikas Sharma
+EMAIL           : vikas.sharma38@hotmail.com
+PHONE           : +91-8436928493
+LOCATION        : Surat
+EXPERIENCE      : 3 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Android Developer with 3 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Java, Dagger, and Kotlin.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Java
+  • Dagger
+  • Kotlin
+  • Firebase
+  • REST APIs
+  • MVVM
+  • Coroutines
+  • Git
+  • XML
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Android Developer | Zensar
+2021 - 2023
+Worked on enterprise-level projects using Java and Dagger. Led a team of 8 engineers to deliver features on time.
+
+Android Developer | Accenture
+2022 - 2023
+Worked on enterprise-level projects using Java and Dagger. Led a team of 6 engineers to deliver features on time.
+
+Android Developer | Zensar
+2023 - Present
+Worked on enterprise-level projects using Java and Dagger. Led a team of 4 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in ECE, VIT Vellore (2016)
+
+======================================================

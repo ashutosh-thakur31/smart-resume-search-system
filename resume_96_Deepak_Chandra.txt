@@ -1,0 +1,49 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Deepak Chandra
+EMAIL           : deepak.chandra96@yahoo.com
+PHONE           : +91-8674166755
+LOCATION        : Kochi
+EXPERIENCE      : 5 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Full Stack Python Developer with 5 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in PostgreSQL, Git, and JavaScript.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • PostgreSQL
+  • Git
+  • JavaScript
+  • CSS
+  • AWS
+  • Docker
+  • Django
+  • REST APIs
+  • React
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Full Stack Python Developer | NIIT Technologies
+2019 - 2020
+Worked on enterprise-level projects using PostgreSQL and Git. Led a team of 8 engineers to deliver features on time.
+
+Full Stack Python Developer | TCS
+2021 - 2023
+Worked on enterprise-level projects using PostgreSQL and Git. Led a team of 8 engineers to deliver features on time.
+
+Full Stack Python Developer | Mphasis
+2021 - Present
+Worked on enterprise-level projects using PostgreSQL and Git. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+BCA + MCA, Symbiosis Institute (2018)
+
+======================================================

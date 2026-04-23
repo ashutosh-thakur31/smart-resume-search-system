@@ -1,0 +1,43 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Amit Das
+EMAIL           : amit.das46@hotmail.com
+PHONE           : +91-9742064805
+LOCATION        : Pune
+EXPERIENCE      : 9 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Android Developer with 9 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Gradle, Jetpack Compose, and XML.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Gradle
+  • Jetpack Compose
+  • XML
+  • Room DB
+  • MVVM
+  • Firebase
+  • Java
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Android Developer | Mastech Digital
+2015 - 2017
+Worked on enterprise-level projects using Gradle and Jetpack Compose. Led a team of 8 engineers to deliver features on time.
+
+Android Developer | Accenture
+2016 - Present
+Worked on enterprise-level projects using Gradle and Jetpack Compose. Led a team of 6 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+BCA + MCA, Symbiosis Institute (2018)
+
+======================================================

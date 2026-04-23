@@ -1,0 +1,44 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Swati Mukherjee
+EMAIL           : swati.mukherjee45@outlook.com
+PHONE           : +91-9841422766
+LOCATION        : Jaipur
+EXPERIENCE      : 2 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced DevOps Engineer with 2 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Git, AWS, and Grafana.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Git
+  • AWS
+  • Grafana
+  • Python
+  • Jenkins
+  • Azure
+  • Docker
+  • Terraform
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+DevOps Engineer | L&T Infotech
+2022 - 2024
+Worked on enterprise-level projects using Git and AWS. Led a team of 8 engineers to deliver features on time.
+
+DevOps Engineer | Mindtree
+2025 - Present
+Worked on enterprise-level projects using Git and AWS. Led a team of 9 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in IT, SRM University (2017)
+
+======================================================

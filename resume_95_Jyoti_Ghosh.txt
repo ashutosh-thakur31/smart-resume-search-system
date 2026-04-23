@@ -1,0 +1,50 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Jyoti Ghosh
+EMAIL           : jyoti.ghosh95@gmail.com
+PHONE           : +91-8573524716
+LOCATION        : Delhi
+EXPERIENCE      : 7 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Data Engineer with 7 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Docker, SQL, and Hadoop.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Docker
+  • SQL
+  • Hadoop
+  • AWS
+  • Airflow
+  • Hive
+  • Redshift
+  • Scala
+  • Apache Spark
+  • Databricks
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Data Engineer | IBM India
+2017 - 2018
+Worked on enterprise-level projects using Docker and SQL. Led a team of 8 engineers to deliver features on time.
+
+Data Engineer | Cognizant
+2018 - 2019
+Worked on enterprise-level projects using Docker and SQL. Led a team of 3 engineers to deliver features on time.
+
+Data Engineer | Capgemini
+2021 - Present
+Worked on enterprise-level projects using Docker and SQL. Led a team of 6 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in IT, SRM University (2017)
+
+======================================================

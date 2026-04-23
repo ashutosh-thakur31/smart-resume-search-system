@@ -1,0 +1,45 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Gaurav Sharma
+EMAIL           : gaurav.sharma74@hotmail.com
+PHONE           : +91-9360041897
+LOCATION        : Mumbai
+EXPERIENCE      : 3 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Android Developer with 3 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in XML, REST APIs, and Gradle.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • XML
+  • REST APIs
+  • Gradle
+  • MVVM
+  • Room DB
+  • Git
+  • Jetpack Compose
+  • Android SDK
+  • SQLite
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Android Developer | Mindtree
+2021 - 2024
+Worked on enterprise-level projects using XML and REST APIs. Led a team of 8 engineers to deliver features on time.
+
+Android Developer | Mphasis
+2024 - Present
+Worked on enterprise-level projects using XML and REST APIs. Led a team of 2 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+M.Tech in Software Engineering, IIIT Hyderabad (2020)
+
+======================================================

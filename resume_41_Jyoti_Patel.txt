@@ -1,0 +1,45 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Jyoti Patel
+EMAIL           : jyoti.patel41@outlook.com
+PHONE           : +91-9838854610
+LOCATION        : Ludhiana
+EXPERIENCE      : 8 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced DevOps Engineer with 8 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Jenkins, Prometheus, and Docker.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Jenkins
+  • Prometheus
+  • Docker
+  • Helm
+  • CI/CD
+  • Git
+  • Azure
+  • Grafana
+  • AWS
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+DevOps Engineer | Cyient
+2016 - 2018
+Worked on enterprise-level projects using Jenkins and Prometheus. Led a team of 8 engineers to deliver features on time.
+
+DevOps Engineer | Cognizant
+2018 - Present
+Worked on enterprise-level projects using Jenkins and Prometheus. Led a team of 5 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in Computer Science, IIT Delhi (2018)
+
+======================================================

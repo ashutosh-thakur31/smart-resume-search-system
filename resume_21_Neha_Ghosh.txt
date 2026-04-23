@@ -1,0 +1,39 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Neha Ghosh
+EMAIL           : neha.ghosh21@outlook.com
+PHONE           : +91-8726013830
+LOCATION        : Mumbai
+EXPERIENCE      : 2 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced DevOps Engineer with 2 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Helm, AWS, and Git.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Helm
+  • AWS
+  • Git
+  • Prometheus
+  • Jenkins
+  • Ansible
+  • Kubernetes
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+DevOps Engineer | Capgemini
+2022 - Present
+Worked on enterprise-level projects using Helm and AWS. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in IT, SRM University (2017)
+
+======================================================

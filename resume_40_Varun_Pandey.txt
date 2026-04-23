@@ -1,0 +1,50 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Varun Pandey
+EMAIL           : varun.pandey40@yahoo.com
+PHONE           : +91-8438212571
+LOCATION        : Ahmedabad
+EXPERIENCE      : 1 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced ML Engineer with 1 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in TensorFlow, Pandas, and PyTorch.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • TensorFlow
+  • Pandas
+  • PyTorch
+  • Kubernetes
+  • Python
+  • FastAPI
+  • NumPy
+  • Linux
+  • Airflow
+  • AWS SageMaker
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+ML Engineer | Mphasis
+2023 - 2025
+Worked on enterprise-level projects using TensorFlow and Pandas. Led a team of 8 engineers to deliver features on time.
+
+ML Engineer | NIIT Technologies
+2024 - 2025
+Worked on enterprise-level projects using TensorFlow and Pandas. Led a team of 8 engineers to deliver features on time.
+
+ML Engineer | KPIT
+2027 - Present
+Worked on enterprise-level projects using TensorFlow and Pandas. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.E. in Information Technology, BITS Pilani (2017)
+
+======================================================

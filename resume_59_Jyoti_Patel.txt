@@ -1,0 +1,42 @@
+======================================================
+                        RESUME
+======================================================
+
+NAME            : Jyoti Patel
+EMAIL           : jyoti.patel59@gmail.com
+PHONE           : +91-9650411312
+LOCATION        : Kolkata
+EXPERIENCE      : 7 years
+
+------------------------------------------------------
+PROFESSIONAL SUMMARY
+------------------------------------------------------
+Experienced Python Developer with 7 years of hands-on industry experience. Passionate about building scalable, production-grade software solutions. Strong background in Git, Flask, and REST APIs.
+
+------------------------------------------------------
+SKILLS
+------------------------------------------------------
+  • Git
+  • Flask
+  • REST APIs
+  • AWS
+  • FastAPI
+  • Redis
+  • Pandas
+  • PostgreSQL
+  • Python
+  • Docker
+
+------------------------------------------------------
+WORK EXPERIENCE
+------------------------------------------------------
+Python Developer | Birlasoft
+2017 - Present
+Worked on enterprise-level projects using Git and Flask. Led a team of 8 engineers to deliver features on time.
+
+------------------------------------------------------
+EDUCATION
+------------------------------------------------------
+B.Tech in CSE, Amity University (2019)
+
+======================================================
